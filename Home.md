@@ -23,15 +23,15 @@ Le bot répondra alors avec des informations météorologiques actualisées pour
  
 Le code est écrit en JavaScript et utilise la bibliothèque Discord.js pour interagir avec l'API Discord et récupérer les informations météorologiques via une API gratuite sur le site de Weatherstak.
 
-** Configuration :**
+**Configuration :**
 Avant d'utiliser ce bot, assurez-vous de configurer les paramètres nécessaires dans le fichier config.js. Ces paramètres incluent le jeton Discord (token) et d'autres informations d'identification pour l'API météo utilisée.
 
-**Lancement du projet : **
+**Lancement du projet :**
 
 Pour lancer ce projet, assurez-vous d'avoir Node.js installé sur votre système. Exécutez ensuite la commande suivante dans votre terminal pour installer les dépendances :
 
-**npm install discord.js**
-**npm install node-fetch**
+**npm install discord.js** /n
+**npm install node-fetch** /n
 **npm install node-cron**
 
 Une fois les dépendances installées, vous pouvez démarrer le bot en exécutant la commande suivante : 
