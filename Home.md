@@ -20,6 +20,8 @@ Le bot répondra alors avec des informations météorologiques actualisées pour
 Pour afficher le planning du jour lancer la commande suivante : 
 ``/planning``
 
+Si vous faite la commande : ``/quoi`` le bot répondra par **coubeh**, en réference avec un vidéo tik tok drôle.
+
 **Documentation technique**
 
 **Structure du code :**
