@@ -1,14 +1,14 @@
-**#Documentation Wiki**
+**Documentation Wiki**
 
-**##Manuel d'utilisateur**
+**Manuel d'utilisateur**
 ***
 
 
-**##Utilisation du programme :**
+**Utilisation du programme :**
 
 Ce programme est un bot Discord conçu pour fournir des informations météorologiques sur une ville spécifique. Lorsqu'il est ajouté à un serveur Discord et correctement configuré, les utilisateurs peuvent invoquer le bot en utilisant une commande spécifique pour obtenir des informations météorologiques actualisées sur la ville spécifiée.
 
-**##Commande d'utilisation :**
+**Commande d'utilisation :**
 
 Pour utiliser ce bot, les utilisateurs doivent simplement invoquer la commande suivante dans un canal Discord :
 
@@ -16,16 +16,16 @@ Pour utiliser ce bot, les utilisateurs doivent simplement invoquer la commande s
 
 Le bot répondra alors avec des informations météorologiques actualisées pour la ville configurée.
 
-**## Documentation technique**
+**Documentation technique**
 
-**## Structure du code :**
+**Structure du code :**
  
 Le code est écrit en JavaScript et utilise la bibliothèque Discord.js pour interagir avec l'API Discord et récupérer les informations météorologiques via une API gratuite sur le site de Weatherstak.
 
-**## Configuration :**
+** Configuration :**
 Avant d'utiliser ce bot, assurez-vous de configurer les paramètres nécessaires dans le fichier config.js. Ces paramètres incluent le jeton Discord (token) et d'autres informations d'identification pour l'API météo utilisée.
 
-**## Lancement du projet : **
+**Lancement du projet : **
 
 Pour lancer ce projet, assurez-vous d'avoir Node.js installé sur votre système. Exécutez ensuite la commande suivante dans votre terminal pour installer les dépendances :
 
