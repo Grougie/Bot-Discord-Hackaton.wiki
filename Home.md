@@ -38,4 +38,4 @@ Une fois les dépendances installées, vous pouvez démarrer le bot en exécutan
 
 ``node meteo.js``
 
-Assurez-vous que le bot est correctement ajouté à votre serveur Discord et qu'il a les autorisations nécessaires pour envoyer des messages dans les canaux appropriés.> 
+Assurez-vous que le bot est correctement ajouté à votre serveur Discord et qu'il a les autorisations nécessaires pour envoyer des messages dans les canaux appropriés.
