@@ -1,14 +1,14 @@
-**# Documentation Wiki**
+**#Documentation Wiki**
 
-**## Manuel d'utilisateur**
+**##Manuel d'utilisateur**
 ***
 
 
-**## Utilisation du programme :**
+**##Utilisation du programme :**
 
 Ce programme est un bot Discord conçu pour fournir des informations météorologiques sur une ville spécifique. Lorsqu'il est ajouté à un serveur Discord et correctement configuré, les utilisateurs peuvent invoquer le bot en utilisant une commande spécifique pour obtenir des informations météorologiques actualisées sur la ville spécifiée.
 
-**## Commande d'utilisation :**
+**##Commande d'utilisation :**
 
 Pour utiliser ce bot, les utilisateurs doivent simplement invoquer la commande suivante dans un canal Discord :
 
