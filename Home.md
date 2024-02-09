@@ -13,9 +13,12 @@ Ce programme est un bot Discord conçu pour fournir des informations météorolo
 
 Pour utiliser ce bot, les utilisateurs doivent simplement invoquer la commande suivante dans un canal Discord :
 
-``!meteo``
+``/meteo``
 
 Le bot répondra alors avec des informations météorologiques actualisées pour la ville configurée.
+
+Pour afficher le planning du jour lancer la commande suivante : 
+``/planning``
 
 **Documentation technique**
 
@@ -36,6 +39,6 @@ Pour lancer ce projet, assurez-vous d'avoir Node.js installé sur votre système
 
 Une fois les dépendances installées, vous pouvez démarrer le bot en exécutant la commande suivante : 
 
-``node nom_du_fichier_principal.js``
+``node index.js``
 
 Assurez-vous que le bot est correctement ajouté à votre serveur Discord et qu'il a les autorisations nécessaires pour envoyer des messages dans les canaux appropriés.
